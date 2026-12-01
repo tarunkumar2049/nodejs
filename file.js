@@ -1,5 +1,13 @@
 import fs from "fs";
 
+// Create File - fs.writefile
+// Read File - fs.readfile
+// Update file - fs.appendfile
+// Delete File - fs.unlink
+// Create Folder - fs.mkdir
+// Delete Folder - fs.rmdir
+// Rename - fs.rename
+
 // Create File
 // Sync
 
