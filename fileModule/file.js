@@ -58,7 +58,7 @@ import fs from "fs";
 // Delete File
 // Sync
 
-// const deleteFile = fs.unlinkSync("notes3.txt");
+// const deleteFile = fs.unlinkSync("notes.txt");
 // console.log("File is deleted");
 
 // Async
@@ -71,7 +71,7 @@ import fs from "fs";
 // Create Folder
 // Sync
 
-// const createFolder = fs.mkdirSync("Frontend")
+// const createFolder = fs.mkdirSync("pathModule")
 // console.log("Folder is created");
 
 // const createFolder = fs.mkdirSync("Backend/nodejs", { recursive: true });
@@ -96,7 +96,7 @@ import fs from "fs";
 // Delete Folder
 // Sync
 
-// const delFol = fs.rmdirSync("Folder/Database", { recursive: true });
+// const delFol = fs.rmdirSync("DATABASE");
 // console.log("Folder is deleted");
 
 // Async
