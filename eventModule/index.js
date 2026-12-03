@@ -9,6 +9,8 @@ emitter.on("add", (args) => {
 
 // emitter.emit("add", {username:"tarun",age:20,course:"bca"});
 
+
+
 const data = new event();
 data.once("Login", () => {
   console.log("User Logged In");
