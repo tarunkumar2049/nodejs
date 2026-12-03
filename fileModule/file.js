@@ -131,3 +131,13 @@ import fs from "fs";
 //   }
 //   console.log("Folder is renamed");
 // });
+
+// if (fs.existsSync("sum.js")) {
+//   console.log("file exists");
+// } else {
+//   console.log("file does not exists");
+// }
+
+// fs.renameSync("add.js","sum-copy.js");
+
+// fs.readdirSync(".")   //read files in a directory
